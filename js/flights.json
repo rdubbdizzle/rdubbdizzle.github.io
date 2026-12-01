@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-11-27T06:00:00-07:00",
-  "asOfLabel": "McChord · 20 Nov 2026, 1830L",
+  "asOf": "2026-12-01T06:00:00-07:00",
+  "asOfLabel": "McChord · 20 Nov 2026, 1830L  ·  Travis · 1 Dec 2026",
   "sourceUrl": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Lewis-McChord%20Passenger%20Terminal/TCM72hr.pdf",
   "sources": [
     {
@@ -8,9 +8,15 @@
       "url": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Lewis-McChord%20Passenger%20Terminal/TCM72hr.pdf",
       "asOfLabel": "McChord · 20 Nov 2026, 1830L",
       "horizon": "72hr"
+    },
+    {
+      "origin": "suu",
+      "url": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Travis%20Passenger%20Terminal/TRAVIS_72HRS_01DEC26.pdf",
+      "asOfLabel": "Travis · 1 Dec 2026",
+      "horizon": "72hr"
     }
   ],
-  "fetchedAt": "2026-11-29T21:38:40Z",
+  "fetchedAt": "2026-12-01T18:39:43Z",
   "flights": [
     {
       "id": "tcm-1121-ramstein-germany-0600",

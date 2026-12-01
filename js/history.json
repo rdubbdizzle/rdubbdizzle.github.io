@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:06:59Z",
+  "updatedAt": "2026-12-01T04:34:56Z",
   "rows": [
     {
       "id": "suu-2026-11-26-jb-lewis-mcchord-wa-53T",
@@ -123,6 +123,16 @@
       "source": "72hr"
     },
     {
+      "id": "tcm-2026-11-13-travis-afb-ca-52",
+      "origin": "tcm",
+      "date": "2026-11-13",
+      "dest": "Travis AFB, CA",
+      "released": "52",
+      "used": "2",
+      "cat": "VI",
+      "source": "rollcall"
+    },
+    {
       "id": "suu-2026-11-13-tbdjb-pearl-harbor-hickam-hi-andersen-afb-guam16-TBD",
       "origin": "suu",
       "date": "2026-11-13",
@@ -143,6 +153,16 @@
       "used": "",
       "cat": "",
       "source": "72hr"
+    },
+    {
+      "id": "tcm-2026-11-10-nellis-afb-nv-nellis-afb-nv-wright-patterson-afb-0",
+      "origin": "tcm",
+      "date": "2026-11-10",
+      "dest": "Nellis AFB, NV / Nellis AFB, NV / Wright Patterson AFB, OH / Elmendorf AFB, AK 40 40 27 12 2 0",
+      "released": "0",
+      "used": "0",
+      "cat": "VI",
+      "source": "rollcall"
     },
     {
       "id": "suu-2026-11-10-jb-pearl-harbor-hickam-hi-TBD",
@@ -176,6 +196,36 @@
       "used": "",
       "cat": "",
       "source": "72hr"
+    },
+    {
+      "id": "tcm-2026-11-09-kelly-fld-tx-ramstein-ab-germany-daniel-k-inouye-3",
+      "origin": "tcm",
+      "date": "2026-11-09",
+      "dest": "Kelly FLD TX Ramstein AB, Germany / Daniel K Inouye INTL, HI 40 52 46 0",
+      "released": "3",
+      "used": "3",
+      "cat": "",
+      "source": "rollcall"
+    },
+    {
+      "id": "tcm-2026-11-08-daniel-k-inouye-intl-hi-delayed-joint-base-andre-3",
+      "origin": "tcm",
+      "date": "2026-11-08",
+      "dest": "Daniel K Inouye INTL, HI (Delayed) Joint Base Andrews, MD 46 53",
+      "released": "3",
+      "used": "0",
+      "cat": "VI",
+      "source": "rollcall"
+    },
+    {
+      "id": "tcm-2026-11-07-elmendorf-afb-ak-46",
+      "origin": "tcm",
+      "date": "2026-11-07",
+      "dest": "Elmendorf AFB, AK",
+      "released": "46",
+      "used": "3",
+      "cat": "VI",
+      "source": "rollcall"
     },
     {
       "id": "suu-2026-11-05-jb-pearl-harbor-hickam-hi-73T",
@@ -264,6 +314,16 @@
       "used": "",
       "cat": "",
       "source": "72hr"
+    },
+    {
+      "id": "tcm-2026-10-25-2353z-3",
+      "origin": "tcm",
+      "date": "2026-10-25",
+      "dest": "2353Z -",
+      "released": "3",
+      "used": "3",
+      "cat": "",
+      "source": "rollcall"
     },
     {
       "id": "suu-2026-10-24-jb-pearl-harbor-hickam-hi-andersen-afb-guam-yoko-73T",

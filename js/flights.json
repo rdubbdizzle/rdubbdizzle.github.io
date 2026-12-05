@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-03T06:00:00-07:00",
-  "asOfLabel": "McChord · 20 Nov 2026, 1830L  ·  Travis · 2 Dec 2026",
+  "asOf": "2026-12-04T06:00:00-07:00",
+  "asOfLabel": "McChord · 20 Nov 2026, 1830L  ·  Travis · 4 Dec 2026",
   "sourceUrl": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Lewis-McChord%20Passenger%20Terminal/TCM72hr.pdf",
   "sources": [
     {
@@ -11,12 +11,12 @@
     },
     {
       "origin": "suu",
-      "url": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Travis%20Passenger%20Terminal/TRAVIS_72HRS_02DEC26.pdf",
-      "asOfLabel": "Travis · 2 Dec 2026",
+      "url": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Travis%20Passenger%20Terminal/TRAVIS_72HRS_04DEC26.pdf",
+      "asOfLabel": "Travis · 4 Dec 2026",
       "horizon": "72hr"
     }
   ],
-  "fetchedAt": "2026-12-04T21:54:26Z",
+  "fetchedAt": "2026-12-05T10:13:48Z",
   "flights": [
     {
       "id": "tcm-1121-ramstein-germany-0600",
@@ -52,54 +52,6 @@
       "seats": "53T",
       "kind": "tent",
       "note": "53 tentative seats posted",
-      "horizon": "72hr"
-    },
-    {
-      "id": "suu-1203-jb-pearl-harbor-hickam-hi-andersen-afb-guam-kade-1430",
-      "origin": "suu",
-      "date": "2026-12-03",
-      "roll": "14:30",
-      "dest": "JB Pearl Harbor-Hickam, HI / Andersen AFB, Guam / Kadena AB, Japan / Yokota AB, Japan",
-      "destKey": "jb pearl harbor-hickam, hi / andersen afb, guam / kadena ab, japan / yokota ab, japan jb pearl harbor-hickam, hi andersen afb, guam kadena ab, japan yokota ab, japan hawaii honolulu",
-      "seats": "TBD",
-      "kind": "tbd",
-      "note": "Seat count unpublished",
-      "horizon": "72hr"
-    },
-    {
-      "id": "suu-1204-dover-afb-de-0705",
-      "origin": "suu",
-      "date": "2026-12-04",
-      "roll": "07:05",
-      "dest": "Dover AFB, DE",
-      "destKey": "dover afb, de dover afb, de",
-      "seats": "TBD",
-      "kind": "tbd",
-      "note": "Seat count unpublished",
-      "horizon": "72hr"
-    },
-    {
-      "id": "suu-1204-jb-lewis-mcchord-wa-0945",
-      "origin": "suu",
-      "date": "2026-12-04",
-      "roll": "09:45",
-      "dest": "JB Lewis-McChord, WA",
-      "destKey": "jb lewis-mcchord, wa jb lewis-mcchord, wa",
-      "seats": "TBD",
-      "kind": "tbd",
-      "note": "Seat count unpublished",
-      "horizon": "72hr"
-    },
-    {
-      "id": "suu-1204-jb-pearl-harbor-hickam-hi-andersen-afb-guam-1725",
-      "origin": "suu",
-      "date": "2026-12-04",
-      "roll": "17:25",
-      "dest": "JB Pearl Harbor-Hickam, HI / Andersen AFB, Guam",
-      "destKey": "jb pearl harbor-hickam, hi / andersen afb, guam jb pearl harbor-hickam, hi andersen afb, guam hawaii honolulu",
-      "seats": "TBD",
-      "kind": "tbd",
-      "note": "Seat count unpublished",
       "horizon": "72hr"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T10:15:06Z",
+  "updatedAt": "2026-12-05T21:48:26Z",
   "rows": [
     {
       "id": "suu-2026-12-04-jb-lewis-mcchord-wa-TBD",
@@ -33,6 +33,86 @@
       "used": "",
       "cat": "",
       "source": "72hr"
+    },
+    {
+      "id": "tcm-2026-12-02-fairchild-afb-wa-0",
+      "origin": "tcm",
+      "date": "2026-12-02",
+      "dest": "Fairchild AFB, WA",
+      "released": "0",
+      "used": "0",
+      "cat": "",
+      "source": "rollcall"
+    },
+    {
+      "id": "tcm-2026-11-30-hill-afb-ut-nellis-afb-nv-kelly-field-tx-52f-40f-0",
+      "origin": "tcm",
+      "date": "2026-11-30",
+      "dest": "Hill AFB, UT / Nellis AFB, NV / Kelly FIELD, TX 52F 40F 0F",
+      "released": "0",
+      "used": "0",
+      "cat": "",
+      "source": "rollcall"
+    },
+    {
+      "id": "tcm-2026-11-30--0",
+      "origin": "tcm",
+      "date": "2026-11-30",
+      "dest": "- - - - - -",
+      "released": "0",
+      "used": "0",
+      "cat": "",
+      "source": "rollcall"
+    },
+    {
+      "id": "tcm-2026-11-29-joe-foss-fld-sd-nellis-afb-nv-40f-40f-0",
+      "origin": "tcm",
+      "date": "2026-11-29",
+      "dest": "Joe Foss FLD, SD / Nellis AFB, NV 40F 40F",
+      "released": "0",
+      "used": "0",
+      "cat": "",
+      "source": "rollcall"
+    },
+    {
+      "id": "tcm-2026-11-29--0",
+      "origin": "tcm",
+      "date": "2026-11-29",
+      "dest": "- - -",
+      "released": "0",
+      "used": "0",
+      "cat": "",
+      "source": "rollcall"
+    },
+    {
+      "id": "tcm-2026-11-28-travis-afb-ca-jb-elmendorf-ak-travis-afb-ca-53f--0",
+      "origin": "tcm",
+      "date": "2026-11-28",
+      "dest": "Travis AFB, CA / JB Elmendorf, AK / Travis AFB, CA 53F 53F 53F 0",
+      "released": "0",
+      "used": "0",
+      "cat": "",
+      "source": "rollcall"
+    },
+    {
+      "id": "tcm-2026-11-28-0-0",
+      "origin": "tcm",
+      "date": "2026-11-28",
+      "dest": "- - - - - 0",
+      "released": "0",
+      "used": "0",
+      "cat": "",
+      "source": "rollcall"
+    },
+    {
+      "id": "tcm-2026-11-27-travis-afb-ca-jb-charleston-sc-53f-0",
+      "origin": "tcm",
+      "date": "2026-11-27",
+      "dest": "Travis AFB, CA / JB Charleston, SC 53F",
+      "released": "0",
+      "used": "0",
+      "cat": "",
+      "source": "rollcall"
     },
     {
       "id": "suu-2026-11-26-jb-lewis-mcchord-wa-53T",

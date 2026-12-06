@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-06T09:54:49Z",
+  "updatedAt": "2026-12-06T21:44:21Z",
   "rows": [
+    {
+      "id": "tcm-2026-12-05-rota-spain-40T",
+      "origin": "tcm",
+      "date": "2026-12-05",
+      "roll": "10:00",
+      "dest": "Rota, Spain",
+      "released": "40T",
+      "used": "",
+      "cat": "",
+      "source": "72hr"
+    },
+    {
+      "id": "tcm-2026-12-04-fairchild-afb-wa-18F",
+      "origin": "tcm",
+      "date": "2026-12-04",
+      "roll": "07:00",
+      "dest": "Fairchild AFB, WA",
+      "released": "18F",
+      "used": "",
+      "cat": "",
+      "source": "72hr"
+    },
     {
       "id": "suu-2026-12-04-jb-lewis-mcchord-wa-TBD",
       "origin": "suu",

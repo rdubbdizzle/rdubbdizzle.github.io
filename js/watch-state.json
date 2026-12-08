@@ -44,7 +44,14 @@
     "travis-hawaii:suu-1127-jb-pearl-harbor-hickam-hi-kadena-ab-japan-yokota-1545",
     "travis-hawaii:suu-1127-tbdjb-pearl-harbor-hickam-hi-andersen-afb-guam11-0710",
     "travis-hawaii:suu-1203-jb-pearl-harbor-hickam-hi-andersen-afb-guam-kade-1430",
-    "travis-hawaii:suu-1204-jb-pearl-harbor-hickam-hi-andersen-afb-guam-1725"
+    "travis-hawaii:suu-1204-jb-pearl-harbor-hickam-hi-andersen-afb-guam-1725",
+    "travis-hawaii:suu-1208-jb-pearl-harbor-hickam-hi-osan-ab-japan-0525",
+    "travis-hawaii:suu-1209-jb-pearl-harbor-hickam-hi-0650",
+    "travis-hawaii:suu-1209-jb-pearl-harbor-hickam-hi-1055"
   ],
-  "lastMatches": []
+  "lastMatches": [
+    "travis-hawaii:suu-1208-jb-pearl-harbor-hickam-hi-osan-ab-japan-0525",
+    "travis-hawaii:suu-1209-jb-pearl-harbor-hickam-hi-0650",
+    "travis-hawaii:suu-1209-jb-pearl-harbor-hickam-hi-1055"
+  ]
 }

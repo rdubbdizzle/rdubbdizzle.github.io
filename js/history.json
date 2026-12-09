@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-08T12:53:34Z",
+  "updatedAt": "2026-12-09T00:40:05Z",
   "rows": [
+    {
+      "id": "suu-2026-12-08-jb-pearl-harbor-hickam-hi-osan-ab-japan-73T",
+      "origin": "suu",
+      "date": "2026-12-08",
+      "roll": "05:25",
+      "dest": "JB Pearl Harbor-Hickam, HI / Osan AB, Japan",
+      "released": "73T",
+      "used": "",
+      "cat": "",
+      "source": "72hr"
+    },
+    {
+      "id": "suu-2026-12-08-jb-elmendorf-richardson-ak-yokota-ab-japan-TBD",
+      "origin": "suu",
+      "date": "2026-12-08",
+      "roll": "08:40",
+      "dest": "JB Elmendorf-Richardson, AK / Yokota AB, Japan",
+      "released": "TBD",
+      "used": "",
+      "cat": "",
+      "source": "72hr"
+    },
     {
       "id": "tcm-2026-12-05-rota-spain-40T",
       "origin": "tcm",

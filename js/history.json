@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-11T17:43:05Z",
+  "updatedAt": "2026-12-12T06:58:57Z",
   "rows": [
+    {
+      "id": "suu-2026-12-11-jb-lewis-mcchord-wa-53",
+      "origin": "suu",
+      "date": "2026-12-11",
+      "dest": "JB Lewis-McChord, WA",
+      "released": "53",
+      "used": "1",
+      "cat": "VI",
+      "source": "rollcall"
+    },
+    {
+      "id": "suu-2026-12-10-westover-arb-ca-17",
+      "origin": "suu",
+      "date": "2026-12-10",
+      "dest": "Westover ARB, CA",
+      "released": "17",
+      "used": "0",
+      "cat": "",
+      "source": "rollcall"
+    },
+    {
+      "id": "suu-2026-12-10-jb-pearl-harbor-hickam-hi-osan-ab-korea-73",
+      "origin": "suu",
+      "date": "2026-12-10",
+      "dest": "JB Pearl Harbor-Hickam, HI / Osan AB, Korea",
+      "released": "73",
+      "used": "13",
+      "cat": "VI",
+      "source": "rollcall"
+    },
+    {
+      "id": "suu-2026-12-09-westover-arb-ma-17",
+      "origin": "suu",
+      "date": "2026-12-09",
+      "dest": "Westover ARB, MA",
+      "released": "17",
+      "used": "0",
+      "cat": "",
+      "source": "rollcall"
+    },
+    {
+      "id": "suu-2026-12-08-jb-pearl-harbor-hickam-hi-osan-ab-korea-73",
+      "origin": "suu",
+      "date": "2026-12-08",
+      "dest": "JB Pearl Harbor-Hickam, HI / Osan AB, Korea",
+      "released": "73",
+      "used": "9",
+      "cat": "VI",
+      "source": "rollcall"
+    },
     {
       "id": "suu-2026-12-08-jb-pearl-harbor-hickam-hi-osan-ab-japan-73T",
       "origin": "suu",
@@ -24,6 +74,16 @@
       "source": "72hr"
     },
     {
+      "id": "suu-2026-12-06-dover-afb-de-53",
+      "origin": "suu",
+      "date": "2026-12-06",
+      "dest": "Dover AFB, DE",
+      "released": "53",
+      "used": "5",
+      "cat": "VI",
+      "source": "rollcall"
+    },
+    {
       "id": "tcm-2026-12-05-rota-spain-40T",
       "origin": "tcm",
       "date": "2026-12-05",
@@ -33,6 +93,16 @@
       "used": "",
       "cat": "",
       "source": "72hr"
+    },
+    {
+      "id": "suu-2026-12-05-jb-pearl-harbor-hickam-hi-andersen-afb-guam-yoko-73",
+      "origin": "suu",
+      "date": "2026-12-05",
+      "dest": "JB Pearl Harbor-Hickam, HI / Andersen AFB, Guam / Yokota AB, Japan",
+      "released": "73",
+      "used": "1",
+      "cat": "VI",
+      "source": "rollcall"
     },
     {
       "id": "tcm-2026-12-04-fairchild-afb-wa-18F",

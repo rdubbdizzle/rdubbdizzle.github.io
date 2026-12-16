@@ -1,6 +1,111 @@
 {
-  "updatedAt": "2026-12-16T13:14:47Z",
+  "updatedAt": "2026-12-16T22:12:16Z",
   "rows": [
+    {
+      "id": "suu-2026-12-16-point-mugu-nas-ca-TBD",
+      "origin": "suu",
+      "date": "2026-12-16",
+      "roll": "12:10",
+      "dest": "Point Mugu NAS, CA",
+      "released": "TBD",
+      "used": "",
+      "cat": "",
+      "source": "72hr"
+    },
+    {
+      "id": "suu-2026-12-16-march-arb-ca-19T",
+      "origin": "suu",
+      "date": "2026-12-16",
+      "roll": "10:15",
+      "dest": "March ARB, CA",
+      "released": "19T",
+      "used": "",
+      "cat": "",
+      "source": "72hr"
+    },
+    {
+      "id": "suu-2026-12-16-march-arb-ca-19",
+      "origin": "suu",
+      "date": "2026-12-16",
+      "dest": "March ARB, CA",
+      "released": "19",
+      "used": "0",
+      "cat": "",
+      "source": "rollcall"
+    },
+    {
+      "id": "suu-2026-12-16-jb-pearl-harbor-hickam-hi-TBD",
+      "origin": "suu",
+      "date": "2026-12-16",
+      "roll": "11:50",
+      "dest": "JB Pearl Harbor-Hickam, HI",
+      "released": "TBD",
+      "used": "",
+      "cat": "",
+      "source": "72hr"
+    },
+    {
+      "id": "suu-2026-12-16-jb-lewis-mcchord-wa-TBD",
+      "origin": "suu",
+      "date": "2026-12-16",
+      "roll": "12:55",
+      "dest": "JB Lewis-McChord, WA",
+      "released": "TBD",
+      "used": "",
+      "cat": "",
+      "source": "72hr"
+    },
+    {
+      "id": "suu-2026-12-16-jb-lewis-mcchord-wa-19",
+      "origin": "suu",
+      "date": "2026-12-16",
+      "dest": "JB Lewis-McChord, WA",
+      "released": "19",
+      "used": "0",
+      "cat": "",
+      "source": "rollcall"
+    },
+    {
+      "id": "suu-2026-12-15-jb-pearl-harbor-hickam-hi-kadena-ab-japan-yokota-71F",
+      "origin": "suu",
+      "date": "2026-12-15",
+      "roll": "14:10",
+      "dest": "JB Pearl Harbor-Hickam, HI / Kadena AB, Japan / Yokota AB, Japan",
+      "released": "71F",
+      "used": "",
+      "cat": "",
+      "source": "72hr"
+    },
+    {
+      "id": "suu-2026-12-15-jb-pearl-harbor-hickam-hi-kadena-ab-japan-yokota-71",
+      "origin": "suu",
+      "date": "2026-12-15",
+      "dest": "JB Pearl Harbor-Hickam, HI / Kadena AB, Japan / Yokota AB, Japan",
+      "released": "71",
+      "used": "15",
+      "cat": "VI",
+      "source": "rollcall"
+    },
+    {
+      "id": "suu-2026-12-14-jb-pearl-harbor-hickam-hi-19",
+      "origin": "suu",
+      "date": "2026-12-14",
+      "dest": "JB Pearl Harbor-Hickam, HI",
+      "released": "19",
+      "used": "3",
+      "cat": "VI",
+      "source": "rollcall"
+    },
+    {
+      "id": "suu-2026-12-13-jb-elmendorf-richardson-ak-yokota-ab-japan-19",
+      "origin": "suu",
+      "date": "2026-12-13",
+      "dest": "JB Elmendorf-Richardson, AK / Yokota AB, Japan",
+      "released": "19",
+      "used": "4",
+      "cat": "VI",
+      "source": "rollcall"
+    },
     {
       "id": "suu-2026-12-11-jb-lewis-mcchord-wa-53",
       "origin": "suu",

@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-14T06:00:00-07:00",
-  "asOfLabel": "McChord · 3 Dec 2026, 0530L  ·  Travis · 14 Dec 2026",
+  "asOfLabel": "McChord · 3 Dec 2026, 0530L",
   "sourceUrl": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Lewis-McChord%20Passenger%20Terminal/TCM72hr.pdf",
   "sources": [
     {
@@ -8,15 +8,9 @@
       "url": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Lewis-McChord%20Passenger%20Terminal/TCM72hr.pdf",
       "asOfLabel": "McChord · 3 Dec 2026, 0530L",
       "horizon": "72hr"
-    },
-    {
-      "origin": "suu",
-      "url": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Travis%20Passenger%20Terminal/TRAVIS_72HRS_14DEC26.pdf",
-      "asOfLabel": "Travis · 14 Dec 2026",
-      "horizon": "72hr"
     }
   ],
-  "fetchedAt": "2026-12-15T21:13:20Z",
+  "fetchedAt": "2026-12-16T06:57:47Z",
   "flights": [
     {
       "id": "tcm-1204-fairchild-afb-wa-0700",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:12:16Z",
+  "updatedAt": "2026-12-17T08:06:24Z",
   "rows": [
     {
       "id": "suu-2026-12-16-point-mugu-nas-ca-TBD",
@@ -64,6 +64,17 @@
       "used": "0",
       "cat": "",
       "source": "rollcall"
+    },
+    {
+      "id": "suu-2026-12-16-jb-elmendorf-richardson-ak-kadena-ab-japan-yokot-TBD",
+      "origin": "suu",
+      "date": "2026-12-16",
+      "roll": "23:50",
+      "dest": "JB Elmendorf-Richardson, AK / Kadena AB, Japan / Yokota AB, Japan",
+      "released": "TBD",
+      "used": "",
+      "cat": "",
+      "source": "72hr"
     },
     {
       "id": "suu-2026-12-15-jb-pearl-harbor-hickam-hi-kadena-ab-japan-yokota-71F",

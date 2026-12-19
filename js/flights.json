@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-17T06:00:00-07:00",
-  "asOfLabel": "McChord · 3 Dec 2026, 0530L",
+  "asOf": "2026-12-18T06:00:00-07:00",
+  "asOfLabel": "McChord · 3 Dec 2026, 0530L  ·  Travis · 18 Dec 2026",
   "sourceUrl": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Lewis-McChord%20Passenger%20Terminal/TCM72hr.pdf",
   "sources": [
     {
@@ -8,9 +8,15 @@
       "url": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Lewis-McChord%20Passenger%20Terminal/TCM72hr.pdf",
       "asOfLabel": "McChord · 3 Dec 2026, 0530L",
       "horizon": "72hr"
+    },
+    {
+      "origin": "suu",
+      "url": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Travis%20Passenger%20Terminal/TRAVIS_72HRS_18DEC26.pdf",
+      "asOfLabel": "Travis · 18 Dec 2026",
+      "horizon": "72hr"
     }
   ],
-  "fetchedAt": "2026-12-18T18:44:29Z",
+  "fetchedAt": "2026-12-19T07:29:23Z",
   "flights": [
     {
       "id": "tcm-1204-fairchild-afb-wa-0700",
@@ -34,6 +40,18 @@
       "seats": "40T",
       "kind": "tent",
       "note": "40 tentative seats posted",
+      "horizon": "72hr"
+    },
+    {
+      "id": "suu-1219-tbdjb-elmendorf-richardson-ak-yokota-ab-japan045-0425",
+      "origin": "suu",
+      "date": "2026-12-19",
+      "roll": "04:25",
+      "dest": "Tbdjb Elmendorf-Richardson, AK / Yokota AB, Japan0455 53Tjb Lewis-McChord, Wa0950",
+      "destKey": "tbdjb elmendorf-richardson, ak / yokota ab, japan0455 53tjb lewis-mcchord, wa0950 tbdjb elmendorf-richardson, ak yokota ab, japan0455 53tjb lewis-mcchord, wa0950",
+      "seats": "TBD",
+      "kind": "tbd",
+      "note": "Seat count unpublished",
       "horizon": "72hr"
     }
   ]

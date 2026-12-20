@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:14:16Z",
+  "updatedAt": "2026-12-20T07:40:23Z",
   "rows": [
     {
       "id": "suu-2026-12-19-tbdjb-elmendorf-richardson-ak-yokota-ab-japan045-TBD",
@@ -201,6 +201,16 @@
       "source": "72hr"
     },
     {
+      "id": "tcm-2026-12-06-fairchild-afb-wa-20",
+      "origin": "tcm",
+      "date": "2026-12-06",
+      "dest": "Fairchild Afb.Wa",
+      "released": "20",
+      "used": "0",
+      "cat": "",
+      "source": "rollcall"
+    },
+    {
       "id": "suu-2026-12-06-dover-afb-de-53",
       "origin": "suu",
       "date": "2026-12-06",
@@ -222,6 +232,16 @@
       "source": "72hr"
     },
     {
+      "id": "tcm-2026-12-05-rota-spain-0",
+      "origin": "tcm",
+      "date": "2026-12-05",
+      "dest": "Rota, Spain",
+      "released": "0",
+      "used": "0",
+      "cat": "",
+      "source": "rollcall"
+    },
+    {
       "id": "suu-2026-12-05-jb-pearl-harbor-hickam-hi-andersen-afb-guam-yoko-73",
       "origin": "suu",
       "date": "2026-12-05",
@@ -241,6 +261,16 @@
       "used": "",
       "cat": "",
       "source": "72hr"
+    },
+    {
+      "id": "tcm-2026-12-04-fairchild-afb-wa-18",
+      "origin": "tcm",
+      "date": "2026-12-04",
+      "dest": "Fairchild AFB, WA",
+      "released": "18",
+      "used": "0",
+      "cat": "",
+      "source": "rollcall"
     },
     {
       "id": "suu-2026-12-04-jb-lewis-mcchord-wa-TBD",
@@ -280,6 +310,26 @@
       "origin": "tcm",
       "date": "2026-12-02",
       "dest": "Fairchild AFB, WA",
+      "released": "0",
+      "used": "0",
+      "cat": "",
+      "source": "rollcall"
+    },
+    {
+      "id": "tcm-2026-12-01-keflavik-intl-is-north-island-nas-ca-nellis-afb--0",
+      "origin": "tcm",
+      "date": "2026-12-01",
+      "dest": "Keflavik INTL, Is / North Island NAS, CA / Nellis AFB, Na 0F 52F 40F 0",
+      "released": "0",
+      "used": "0",
+      "cat": "",
+      "source": "rollcall"
+    },
+    {
+      "id": "tcm-2026-12-01-0-0",
+      "origin": "tcm",
+      "date": "2026-12-01",
+      "dest": "- - - - - 0",
       "released": "0",
       "used": "0",
       "cat": "",

@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-18T06:00:00-07:00",
-  "asOfLabel": "McChord · 3 Dec 2026, 0530L",
+  "asOf": "2026-12-21T06:00:00-07:00",
+  "asOfLabel": "McChord · 3 Dec 2026, 0530L  ·  Travis · 21 Dec 2026",
   "sourceUrl": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Lewis-McChord%20Passenger%20Terminal/TCM72hr.pdf",
   "sources": [
     {
@@ -8,9 +8,15 @@
       "url": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Lewis-McChord%20Passenger%20Terminal/TCM72hr.pdf",
       "asOfLabel": "McChord · 3 Dec 2026, 0530L",
       "horizon": "72hr"
+    },
+    {
+      "origin": "suu",
+      "url": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Travis%20Passenger%20Terminal/TRAVIS_72HRS_21DEC26.pdf",
+      "asOfLabel": "Travis · 21 Dec 2026",
+      "horizon": "72hr"
     }
   ],
-  "fetchedAt": "2026-12-20T18:13:04Z",
+  "fetchedAt": "2026-12-22T08:29:41Z",
   "flights": [
     {
       "id": "tcm-1204-fairchild-afb-wa-0700",
@@ -34,6 +40,102 @@
       "seats": "40T",
       "kind": "tent",
       "note": "40 tentative seats posted",
+      "horizon": "72hr"
+    },
+    {
+      "id": "suu-1221-jb-pearl-harbor-hickam-hi-andersen-afb-guam-kade-1410",
+      "origin": "suu",
+      "date": "2026-12-21",
+      "roll": "14:10",
+      "dest": "JB Pearl Harbor-Hickam, HI / Andersen AFB, Guam / Kadena AB, Japan",
+      "destKey": "jb pearl harbor-hickam, hi / andersen afb, guam / kadena ab, japan jb pearl harbor-hickam, hi andersen afb, guam kadena ab, japan hawaii honolulu",
+      "seats": "0F",
+      "kind": "firm",
+      "note": "0 firm seats posted",
+      "horizon": "72hr"
+    },
+    {
+      "id": "suu-1221-jb-lewis-mcchord-wa-2100",
+      "origin": "suu",
+      "date": "2026-12-21",
+      "roll": "21:00",
+      "dest": "JB Lewis-McChord, WA",
+      "destKey": "jb lewis-mcchord, wa jb lewis-mcchord, wa",
+      "seats": "53F",
+      "kind": "firm",
+      "note": "53 firm seats posted",
+      "horizon": "72hr"
+    },
+    {
+      "id": "suu-1222-jb-elmendorf-richardson-ak-yokota-ab-japan-kaden-0510",
+      "origin": "suu",
+      "date": "2026-12-22",
+      "roll": "05:10",
+      "dest": "JB Elmendorf-Richardson, AK / Yokota AB, Japan / Kadena AB, Japan",
+      "destKey": "jb elmendorf-richardson, ak / yokota ab, japan / kadena ab, japan jb elmendorf-richardson, ak yokota ab, japan kadena ab, japan",
+      "seats": "TBD",
+      "kind": "tbd",
+      "note": "Seat count unpublished",
+      "horizon": "72hr"
+    },
+    {
+      "id": "suu-1222-fairchild-afb-wa-0540",
+      "origin": "suu",
+      "date": "2026-12-22",
+      "roll": "05:40",
+      "dest": "Fairchild AFB, WA",
+      "destKey": "fairchild afb, wa fairchild afb, wa",
+      "seats": "10T",
+      "kind": "tent",
+      "note": "10 tentative seats posted",
+      "horizon": "72hr"
+    },
+    {
+      "id": "suu-1222-jb-elmendorf-richardson-ak-yokota-ab-japan-kaden-1155",
+      "origin": "suu",
+      "date": "2026-12-22",
+      "roll": "11:55",
+      "dest": "JB Elmendorf-Richardson, AK / Yokota AB, Japan / Kadena AB, Japan",
+      "destKey": "jb elmendorf-richardson, ak / yokota ab, japan / kadena ab, japan jb elmendorf-richardson, ak yokota ab, japan kadena ab, japan",
+      "seats": "TBD",
+      "kind": "tbd",
+      "note": "Seat count unpublished",
+      "horizon": "72hr"
+    },
+    {
+      "id": "suu-1222-march-arb-ca-2250",
+      "origin": "suu",
+      "date": "2026-12-22",
+      "roll": "22:50",
+      "dest": "March ARB, CA",
+      "destKey": "march arb, ca march arb, ca",
+      "seats": "19T",
+      "kind": "tent",
+      "note": "19 tentative seats posted",
+      "horizon": "72hr"
+    },
+    {
+      "id": "suu-1223-dover-afb-de-0240",
+      "origin": "suu",
+      "date": "2026-12-23",
+      "roll": "02:40",
+      "dest": "Dover AFB, DE",
+      "destKey": "dover afb, de dover afb, de",
+      "seats": "73T",
+      "kind": "tent",
+      "note": "73 tentative seats posted",
+      "horizon": "72hr"
+    },
+    {
+      "id": "suu-1223-jb-pearl-harbor-hickam-hi-0710",
+      "origin": "suu",
+      "date": "2026-12-23",
+      "roll": "07:10",
+      "dest": "JB Pearl Harbor-Hickam, HI",
+      "destKey": "jb pearl harbor-hickam, hi jb pearl harbor-hickam, hi hawaii honolulu",
+      "seats": "53T",
+      "kind": "tent",
+      "note": "53 tentative seats posted",
       "horizon": "72hr"
     }
   ]

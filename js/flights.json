@@ -1,12 +1,12 @@
 {
-  "asOf": "2026-12-22T06:00:00-07:00",
-  "asOfLabel": "McChord · 3 Dec 2026, 0530L  ·  Travis · 22 Dec 2026",
+  "asOf": "2026-12-23T05:30:00-07:00",
+  "asOfLabel": "McChord · 23 Dec 2026, 0530L  ·  Travis · 22 Dec 2026",
   "sourceUrl": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Lewis-McChord%20Passenger%20Terminal/TCM72hr.pdf",
   "sources": [
     {
       "origin": "tcm",
       "url": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Lewis-McChord%20Passenger%20Terminal/TCM72hr.pdf",
-      "asOfLabel": "McChord · 3 Dec 2026, 0530L",
+      "asOfLabel": "McChord · 23 Dec 2026, 0530L",
       "horizon": "72hr"
     },
     {
@@ -16,32 +16,8 @@
       "horizon": "72hr"
     }
   ],
-  "fetchedAt": "2026-12-23T08:23:15Z",
+  "fetchedAt": "2026-12-23T19:53:08Z",
   "flights": [
-    {
-      "id": "tcm-1204-fairchild-afb-wa-0700",
-      "origin": "tcm",
-      "date": "2026-12-04",
-      "roll": "07:00",
-      "dest": "Fairchild AFB, WA",
-      "destKey": "fairchild afb, wa fairchild afb, wa",
-      "seats": "18F",
-      "kind": "firm",
-      "note": "18 firm seats posted",
-      "horizon": "72hr"
-    },
-    {
-      "id": "tcm-1205-rota-spain-1000",
-      "origin": "tcm",
-      "date": "2026-12-05",
-      "roll": "10:00",
-      "dest": "Rota, Spain",
-      "destKey": "rota, spain rota, spain",
-      "seats": "40T",
-      "kind": "tent",
-      "note": "40 tentative seats posted",
-      "horizon": "72hr"
-    },
     {
       "id": "suu-1222-jb-elmendorf-richardson-ak-yokota-ab-japan-kaden-1155",
       "origin": "suu",
@@ -88,6 +64,30 @@
       "seats": "53T",
       "kind": "tent",
       "note": "53 tentative seats posted",
+      "horizon": "72hr"
+    },
+    {
+      "id": "tcm-1223-ramstein-ab-germany-0800",
+      "origin": "tcm",
+      "date": "2026-12-23",
+      "roll": "08:00",
+      "dest": "Ramstein AB, Germany",
+      "destKey": "ramstein ab, germany ramstein ab, germany",
+      "seats": "52F",
+      "kind": "firm",
+      "note": "52 firm seats posted",
+      "horizon": "72hr"
+    },
+    {
+      "id": "tcm-1223-ramstein-ab-germany-0900",
+      "origin": "tcm",
+      "date": "2026-12-23",
+      "roll": "09:00",
+      "dest": "Ramstein AB, Germany",
+      "destKey": "ramstein ab, germany ramstein ab, germany",
+      "seats": "52F",
+      "kind": "firm",
+      "note": "52 firm seats posted",
       "horizon": "72hr"
     },
     {

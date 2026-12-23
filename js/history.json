@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-23T08:25:20Z",
+  "updatedAt": "2026-12-23T19:55:10Z",
   "rows": [
+    {
+      "id": "tcm-2026-12-23-ramstein-ab-germany-52F",
+      "origin": "tcm",
+      "date": "2026-12-23",
+      "roll": "08:00",
+      "dest": "Ramstein AB, Germany",
+      "released": "52F",
+      "used": "",
+      "cat": "",
+      "source": "72hr"
+    },
+    {
+      "id": "suu-2026-12-23-jb-pearl-harbor-hickam-hi-53T",
+      "origin": "suu",
+      "date": "2026-12-23",
+      "roll": "07:10",
+      "dest": "JB Pearl Harbor-Hickam, HI",
+      "released": "53T",
+      "used": "",
+      "cat": "",
+      "source": "72hr"
+    },
+    {
+      "id": "suu-2026-12-23-jb-elmendorf-richardson-ak-yokota-ab-japan-kaden-TBD",
+      "origin": "suu",
+      "date": "2026-12-23",
+      "roll": "05:10",
+      "dest": "JB Elmendorf-Richardson, AK / Yokota AB, Japan / Kadena AB, Japan",
+      "released": "TBD",
+      "used": "",
+      "cat": "",
+      "source": "72hr"
+    },
+    {
+      "id": "suu-2026-12-23-jb-elmendorf-richardson-ak-yokota-ab-japan-kaden-1",
+      "origin": "suu",
+      "date": "2026-12-23",
+      "dest": "JB Elmendorf-Richardson, AK / Yokota AB, Japan / Kadena AB, Japan",
+      "released": "1",
+      "used": "1",
+      "cat": "VI",
+      "source": "rollcall"
+    },
+    {
+      "id": "suu-2026-12-23-dover-afb-de-73T",
+      "origin": "suu",
+      "date": "2026-12-23",
+      "roll": "05:45",
+      "dest": "Dover AFB, DE",
+      "released": "73T",
+      "used": "",
+      "cat": "",
+      "source": "72hr"
+    },
     {
       "id": "tcm-2026-12-22-ramstein-ab-germany-24-hours-delayed-travis-afb--5",
       "origin": "tcm",
@@ -42,6 +96,16 @@
       "used": "",
       "cat": "",
       "source": "72hr"
+    },
+    {
+      "id": "suu-2026-12-22-jb-elmendorf-richardson-ak-yokota-ab-japan-kaden-4",
+      "origin": "suu",
+      "date": "2026-12-22",
+      "dest": "JB Elmendorf-Richardson, AK / Yokota AB, Japan / Kadena AB, Japan",
+      "released": "4",
+      "used": "3",
+      "cat": "VI",
+      "source": "rollcall"
     },
     {
       "id": "suu-2026-12-22-fairchild-afb-wa-10T",
@@ -87,6 +151,36 @@
       "source": "72hr"
     },
     {
+      "id": "suu-2026-12-21-jb-lewis-mcchord-wa-53",
+      "origin": "suu",
+      "date": "2026-12-21",
+      "dest": "JB Lewis-McChord, WA",
+      "released": "53",
+      "used": "5",
+      "cat": "VI",
+      "source": "rollcall"
+    },
+    {
+      "id": "suu-2026-12-20-jb-pearl-harbor-hickam-hi-0-20-dec-20226-jb-lewi-51",
+      "origin": "suu",
+      "date": "2026-12-20",
+      "dest": "JB Pearl Harbor-Hickam, HI 0 - - - - - - 20 Dec 20226 JB Lewis-McChord, WA",
+      "released": "51",
+      "used": "7",
+      "cat": "VI",
+      "source": "rollcall"
+    },
+    {
+      "id": "suu-2026-12-20-jb-lewis-mcchord-wa-53",
+      "origin": "suu",
+      "date": "2026-12-20",
+      "dest": "JB Lewis-McChord, WA",
+      "released": "53",
+      "used": "3",
+      "cat": "VI",
+      "source": "rollcall"
+    },
+    {
       "id": "tcm-2026-12-19-phoenix-sky-harbor-intl-az-0",
       "origin": "tcm",
       "date": "2026-12-19",
@@ -114,6 +208,36 @@
       "dest": "Dover AFB, DE",
       "released": "73",
       "used": "7",
+      "cat": "VI",
+      "source": "rollcall"
+    },
+    {
+      "id": "suu-2026-12-17-jb-pearl-harbor-hickam-hi-kadena-ab-japan-yokota-58",
+      "origin": "suu",
+      "date": "2026-12-17",
+      "dest": "JB Pearl Harbor-Hickam, HI / Kadena AB, Japan / Yokota AB, Japan",
+      "released": "58",
+      "used": "32",
+      "cat": "VI",
+      "source": "rollcall"
+    },
+    {
+      "id": "suu-2026-12-17-jb-pearl-harbor-hickam-hi-27",
+      "origin": "suu",
+      "date": "2026-12-17",
+      "dest": "JB Pearl Harbor-Hickam, HI",
+      "released": "27",
+      "used": "17",
+      "cat": "VI",
+      "source": "rollcall"
+    },
+    {
+      "id": "suu-2026-12-17-jb-elmendorf-richardson-ak-kadena-ab-japan-yokot-4",
+      "origin": "suu",
+      "date": "2026-12-17",
+      "dest": "JB Elmendorf-Richardson, AK / Kadena AB, Japan / Yokota AB, Japan",
+      "released": "4",
+      "used": "4",
       "cat": "VI",
       "source": "rollcall"
     },

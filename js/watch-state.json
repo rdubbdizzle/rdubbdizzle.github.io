@@ -50,7 +50,12 @@
     "travis-hawaii:suu-1209-jb-pearl-harbor-hickam-hi-1055",
     "travis-hawaii:suu-1209-tbdjb-pearl-harbor-hickam-hi1055-0910",
     "travis-hawaii:suu-1217-jb-pearl-harbor-hickam-hi-0710",
-    "travis-hawaii:suu-1223-jb-pearl-harbor-hickam-hi-0710"
+    "travis-hawaii:suu-1223-jb-pearl-harbor-hickam-hi-0710",
+    "travis-hawaii:suu-1230-jb-pearl-harbor-hickam-hi-0710",
+    "travis-hawaii:suu-1230-jb-pearl-harbor-hickam-hi-andersen-afb-guam-yoko-0525"
   ],
-  "lastMatches": []
+  "lastMatches": [
+    "travis-hawaii:suu-1230-jb-pearl-harbor-hickam-hi-andersen-afb-guam-yoko-0525",
+    "travis-hawaii:suu-1230-jb-pearl-harbor-hickam-hi-0710"
+  ]
 }

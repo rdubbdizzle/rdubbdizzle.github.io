@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-30T09:01:32Z",
+  "updatedAt": "2026-12-30T20:39:43Z",
   "rows": [
+    {
+      "id": "suu-2026-12-30-jb-pearl-harbor-hickam-hi-andersen-afb-guam-yoko-73T",
+      "origin": "suu",
+      "date": "2026-12-30",
+      "roll": "05:25",
+      "dest": "JB Pearl Harbor-Hickam, HI / Andersen AFB, Guam / Yokota AB, Japan",
+      "released": "73T",
+      "used": "",
+      "cat": "",
+      "source": "72hr"
+    },
+    {
+      "id": "suu-2026-12-30-jb-pearl-harbor-hickam-hi-53T",
+      "origin": "suu",
+      "date": "2026-12-30",
+      "roll": "07:10",
+      "dest": "JB Pearl Harbor-Hickam, HI",
+      "released": "53T",
+      "used": "",
+      "cat": "",
+      "source": "72hr"
+    },
     {
       "id": "tcm-2026-12-23-ramstein-ab-germany-52F",
       "origin": "tcm",

@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-29T06:00:00-07:00",
-  "asOfLabel": "McChord · 23 Dec 2026, 0530L  ·  Travis · 29 Dec 2026",
+  "asOf": "2026-12-31T06:00:00-07:00",
+  "asOfLabel": "McChord · 23 Dec 2026, 0530L  ·  Travis · 31 Dec 2026",
   "sourceUrl": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Joint%20Base%20Lewis-McChord%20Passenger%20Terminal/TCM72hr.pdf",
   "sources": [
     {
@@ -11,12 +11,12 @@
     },
     {
       "origin": "suu",
-      "url": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Travis%20Passenger%20Terminal/TRAVIS_72HRS_29DEC26.pdf",
-      "asOfLabel": "Travis · 29 Dec 2026",
+      "url": "https://www.amc.af.mil/Portals/12/AMC%20Tvl%20Pg/Passenger%20Terminals/AMC%20CONUS%20Terminals/Travis%20Passenger%20Terminal/TRAVIS_72HRS_31DEC26.pdf",
+      "asOfLabel": "Travis · 31 Dec 2026",
       "horizon": "72hr"
     }
   ],
-  "fetchedAt": "2026-12-30T08:59:51Z",
+  "fetchedAt": "2026-12-31T20:49:27Z",
   "flights": [
     {
       "id": "tcm-1223-ramstein-ab-germany-0800",
@@ -43,48 +43,24 @@
       "horizon": "72hr"
     },
     {
-      "id": "suu-1230-jb-pearl-harbor-hickam-hi-andersen-afb-guam-yoko-0525",
+      "id": "suu-0101-jb-lewis-mcchord-wa-0310",
       "origin": "suu",
-      "date": "2026-12-30",
-      "roll": "05:25",
-      "dest": "JB Pearl Harbor-Hickam, HI / Andersen AFB, Guam / Yokota AB, Japan",
-      "destKey": "jb pearl harbor-hickam, hi / andersen afb, guam / yokota ab, japan jb pearl harbor-hickam, hi andersen afb, guam yokota ab, japan hawaii honolulu",
-      "seats": "73T",
-      "kind": "tent",
-      "note": "73 tentative seats posted",
-      "horizon": "72hr"
-    },
-    {
-      "id": "suu-1230-jb-pearl-harbor-hickam-hi-0710",
-      "origin": "suu",
-      "date": "2026-12-30",
-      "roll": "07:10",
-      "dest": "JB Pearl Harbor-Hickam, HI",
-      "destKey": "jb pearl harbor-hickam, hi jb pearl harbor-hickam, hi hawaii honolulu",
+      "date": "2027-01-01",
+      "roll": "03:10",
+      "dest": "JB Lewis-McChord, WA",
+      "destKey": "jb lewis-mcchord, wa jb lewis-mcchord, wa",
       "seats": "53T",
       "kind": "tent",
       "note": "53 tentative seats posted",
       "horizon": "72hr"
     },
     {
-      "id": "suu-1230-jb-elmendorf-richardson-ak-yokota-ab-japan-kaden-1355",
+      "id": "suu-0102-jb-pearl-harbor-hickam-hi-yokota-ab-japan-osan-a-0540",
       "origin": "suu",
-      "date": "2026-12-30",
-      "roll": "13:55",
-      "dest": "JB Elmendorf-Richardson, AK / Yokota AB, Japan / Kadena AB, Japan",
-      "destKey": "jb elmendorf-richardson, ak / yokota ab, japan / kadena ab, japan jb elmendorf-richardson, ak yokota ab, japan kadena ab, japan",
-      "seats": "TBD",
-      "kind": "tbd",
-      "note": "Seat count unpublished",
-      "horizon": "72hr"
-    },
-    {
-      "id": "suu-1231-pease-angb-nh-0540",
-      "origin": "suu",
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "roll": "05:40",
-      "dest": "Pease ANGB, NH",
-      "destKey": "pease angb, nh pease angb, nh",
+      "dest": "JB Pearl Harbor-Hickam, HI / Yokota AB, Japan / Osan AB, Korea",
+      "destKey": "jb pearl harbor-hickam, hi / yokota ab, japan / osan ab, korea jb pearl harbor-hickam, hi yokota ab, japan osan ab, korea hawaii honolulu",
       "seats": "TBD",
       "kind": "tbd",
       "note": "Seat count unpublished",

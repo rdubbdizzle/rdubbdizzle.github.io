@@ -1,5 +1,6 @@
 {
   "notifiedIds": [
+    "travis-hawaii:suu-0102-jb-pearl-harbor-hickam-hi-yokota-ab-japan-osan-a-0540",
     "travis-hawaii:suu-0916-jb-pearl-harbor-hickam-hi-1100",
     "travis-hawaii:suu-0916-jb-pearl-harbor-hickam-hi-kadena-ab-japan-yokota-0640",
     "travis-hawaii:suu-0917-jb-pearl-harbor-hickam-hi-andersen-afb-guam-0355",
@@ -54,5 +55,7 @@
     "travis-hawaii:suu-1230-jb-pearl-harbor-hickam-hi-0710",
     "travis-hawaii:suu-1230-jb-pearl-harbor-hickam-hi-andersen-afb-guam-yoko-0525"
   ],
-  "lastMatches": []
+  "lastMatches": [
+    "travis-hawaii:suu-0102-jb-pearl-harbor-hickam-hi-yokota-ab-japan-osan-a-0540"
+  ]
 }
